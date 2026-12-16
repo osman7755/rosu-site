@@ -1,0 +1,1943 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>РОСУ — ресторан горской кухни</title>
+    <meta name="description" content="РОСУ — ресторан горской кухни в Москве, ул. Каховка, 28к2: хинкал, жижиг-галнаш, курзе, чуду, шашлык. Бронь +7 (963) 050-00-50.">
+
+    <link rel="stylesheet" href="css/ridge.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header" id="header">
+        <div class="container header__inner glass">
+            <a class="header__logo" href="#"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M2 34 12 20 15 24M38 34 28 20 25 24M13 34 16 10H24L27 34ZM15 8 20 2 25 8ZM20 15V19M18 34V28Q20 24 22 28V34M6 34H34"/></svg>РОСУ</a>
+
+            <nav class="header__nav" aria-label="Основная навигация">
+                <a class="header__link" href="#about">О нас</a>
+                <a class="header__link" href="#menu">Меню</a>
+                <a class="header__link" href="#interior">Интерьер</a>
+                <a class="header__link" href="#reviews">Отзывы</a>
+                <a class="header__link" href="#contacts">Контакты</a>
+            </nav>
+
+            <a class="header__phone" href="tel:+79630500050">+7 (963) 050-00-50</a>
+            <a class="btn header__btn" href="#booking">Бронь <svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></a>
+
+            <button class="burger" id="burger" type="button" aria-label="Меню сайта" aria-controls="mobileMenu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Меню для телефона -->
+        <nav class="mobile-menu" id="mobileMenu" aria-label="Основная навигация">
+            <a class="mobile-menu__link" href="#about">О нас</a>
+            <a class="mobile-menu__link" href="#menu">Меню</a>
+            <a class="mobile-menu__link" href="#interior">Интерьер</a>
+            <a class="mobile-menu__link" href="#reviews">Отзывы</a>
+                <a class="mobile-menu__link" href="#contacts">Контакты</a>
+            <a class="mobile-menu__link" href="tel:+79630500050">+7 (963) 050-00-50</a>
+            <a class="btn mobile-menu__btn" href="#booking">Забронировать стол</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Главный экран -->
+        <section class="hero">
+            <div class="landscape" aria-hidden="true"></div>
+            <canvas class="eagle" width="176" height="176" aria-hidden="true"></canvas>
+            <div class="word">
+                <p class="eyebrow">ресторан горской кухни</p>
+                <h1>РОСУ</h1>
+            </div>
+            <div class="landscape ridge" aria-hidden="true"></div>
+            <a class="scroll" href="#about" aria-label="Далее, о нас">SCROLL <i></i></a>
+            <div class="hero__actions">
+                <a class="btn" href="#menu">Смотреть меню <svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></a>
+                <a class="btn btn--outline" href="#booking">Забронировать стол</a>
+            </div>
+            <div class="container dock">
+                <div class="location"><a href="#contacts"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 37Q7 23 7 16A13 13 0 1 1 33 16Q33 23 20 37ZM25 16A5 5 0 1 1 15 16 5 5 0 1 1 25 16"/></svg> Москва, ул. Каховка, 28к2</a><span><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M37 20A17 17 0 1 1 3 20 17 17 0 1 1 37 20M20 10V20L27 24"/></svg> Ежедневно до 00:00</span></div>
+                <div class="tiles"><a class="tile glass" href="#menu" data-category="khinkal"><img class="khinkal-icon" src="img/khinkal-restored.png" width="1536" height="1024" alt=""><span>Хинкал шести видов</span><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></a>
+<a class="tile glass" href="#menu" data-category="grill"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M3 21H37L33 30H7ZM11 30 8 37M29 30 32 37M10 25H12M19 25H21M28 25H30M14 21C8 14 17 12 15 7Q19 9 18 14Q24 10 22 2Q32 13 26 21"/></svg><span>Мангал</span><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></a>
+<div class="tile glass pair"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M2 23C2 8 38 8 38 23C38 36 2 36 2 23ZM2 23Q20 35 38 23M6 18 10 20 13 17 16 19 20 16 24 19 27 17 30 20 34 18M10 24H12M19 22H21M28 24H30"/></svg><span><a href="#menu" data-category="chudu">Чуду</a> и <a href="#menu" data-category="kurze">курзе</a></span><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></div>
+<a class="tile glass" href="#menu" data-category="breakfast"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M5 16H30V21Q30 31 20 32H15Q5 31 5 16ZM30 18Q38 15 37 21Q36 27 29 26M2 35H35M13 12C17 8 10 8 14 4M21 12C25 8 18 8 22 4"/></svg><span>Завтраки</span><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></a>
+</div>
+            </div>
+        </section>
+
+        <!-- Короткие факты -->
+        <div class="container">
+            <div class="facts">
+                <div class="facts__item" ><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M8 4 12 7 16 4 20 7 24 4 28 7 32 4V36L28 33 24 36 20 33 16 36 12 33 8 36ZM13 14H27M13 20H23M13 26H27"/></svg>
+                    <span class="facts__label">Средний чек</span>
+                    <span class="facts__value">1 500–2 500 ₽</span>
+                </div>
+                <div class="facts__item" ><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 3 25 14 37 16 28 24 30 36 20 30 10 36 12 24 3 16 15 14Z"/></svg>
+                    <span class="facts__label">Яндекс Карты</span>
+                    <span class="facts__value">5,0 ★</span>
+                </div>
+                <div class="facts__item" ><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M37 20A17 17 0 1 1 3 20 17 17 0 1 1 37 20M20 10V20L27 24"/></svg>
+                    <span class="facts__label">Каждый день</span>
+                    <span class="facts__value">до 00:00</span>
+                </div>
+                <div class="facts__item" ><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 37Q7 23 7 16A13 13 0 1 1 33 16Q33 23 20 37ZM25 16A5 5 0 1 1 15 16 5 5 0 1 1 25 16"/></svg>
+                    <span class="facts__label">Метро Зюзино</span>
+                    <span class="facts__value">Каховка, 28к2</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- О нас -->
+        <section class="section" id="about">
+ <div class="container">
+ <div class="about">
+ <div class="arch"><img src="img/rosu-gostepreimstvo.webp" alt="Накрытый стол в РОСУ" loading="lazy" width="600" height="800"></div>
+ <div><p class="section__label">О нас</p><h2 class="section__title">Кухня, которую готовят для своих</h2>
+ <ol class="principles"><li>У нас кухня горских народов Кавказа: блюда Дагестана и Чечни.</li><li>Ещё в меню курзе и чуду с разными начинками, большое даргинское чуду,
+                        ботишал и къячи, хахари, шашлык и люля на мангале, хачапури, а для тех,
+                        кто пришёл не за горской кухней, пицца и роллы.</li><li>Алкоголь не подаём, зато
+                        заваривают чай с облепихой, смородиной, малиной и чабрецом.</li><li>Приходите семьёй: для детей есть стульчики. Рядом парковка, в зале Wi-Fi
+                        и спортивные трансляции. Блюда можно взять с собой или заказать доставку.</li></ol></div></div>
+ <h3 class="types">Хинкал шести видов</h3><div class="varieties"><button type="button" data-open="avarskiy" aria-haspopup="dialog">
+ <img src="img/menu/avarskiy-baranina.jpg" alt="Аварский хинкал с бараниной" loading="lazy" decoding="async" width="600" height="600"><span class="type-title">Аварский</span><span class="type-detail">Пышные кусочки теста на кефире</span>
+ <span class="type-action">Выбрать мясо ↗</span></button>
+<button type="button" data-open="darginskiy" aria-haspopup="dialog">
+ <img src="img/menu/darginskiy-myaso.jpg" alt="Даргинский хинкал с сушёным мясом" loading="lazy" decoding="async" width="600" height="600"><span class="type-title">Даргинский</span><span class="type-detail">Пышки из слоёного теста, варятся на пару</span>
+ <span class="type-action">Выбрать мясо ↗</span></button>
+<button type="button" data-open="lakskiy" aria-haspopup="dialog">
+ <img src="img/menu/lakskiy-baranina.jpg" alt="Лакский хинкал с бараниной" loading="lazy" decoding="async" width="600" height="600"><span class="type-title">Лакский</span><span class="type-detail">Клёцки из теста, подаются в бульоне</span>
+ <span class="type-action">Выбрать мясо ↗</span></button>
+<button type="button" data-open="lezginskiy" aria-haspopup="dialog">
+ <img src="img/menu/lezginskiy-kurica.jpg" alt="Кумыкский хинкал с курицей" loading="lazy" decoding="async" width="600" height="600"><span class="type-title">Лезгинский</span><span class="type-detail">Тонкие кусочки теста ромбиками</span>
+ <span class="type-action">Выбрать мясо ↗</span></button>
+<button type="button" data-open="zhizhig" aria-haspopup="dialog">
+ <img src="img/menu/zhizhig-baranina.jpg" alt="Жижиг-галнаш с бараниной" loading="lazy" decoding="async" width="600" height="600"><span class="type-title">Жижиг-галнаш</span><span class="type-detail">Галушки из пшеничной муки</span>
+ <span class="type-action">Выбрать мясо ↗</span></button>
+<button type="button" data-open="ahyar" aria-haspopup="dialog">
+ <img src="img/menu/ahyar-baranina.jpg" alt="Ахьар галнаш с бараниной" loading="lazy" decoding="async" width="600" height="600"><span class="type-title">Ахьар галнаш</span><span class="type-detail">Галушки из кукурузной муки</span>
+ <span class="type-action">Выбрать мясо ↗</span></button></div>
+ </div></section><hr class="divider">
+ <!-- Меню -->
+        <section class="section menu stone" id="menu">
+            <div class="container">
+                <div class="menu__head">
+                    <div>
+                        <p class="section__label">Меню</p>
+                        <h2 class="section__title">Что у нас готовят</h2>
+                    </div>
+                    <div class="menu__tools">
+ <label class="search"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><circle cx="17" cy="17" r="12"/><path d="M26 26L36 36"/></svg>
+ <input type="search" id="findDish" aria-label="Поиск по всему меню" placeholder="Найти блюдо или ингредиент" autocomplete="off"></label>
+ <p class="menu__note">Цены и вес указаны по меню ресторана. Если у вас аллергия, скажите официанту.</p></div>
+                </div>
+
+                <div class="menu__tabs" id="menuTabs" role="group" aria-label="Разделы меню">
+                    <button class="menu__tab menu__tab--active" type="button" data-tab="breakfast" aria-controls="breakfast" aria-pressed="true">Завтраки</button>
+                    <button class="menu__tab" type="button" data-tab="soups" aria-controls="soups" aria-pressed="false">Супы</button>
+                    <button class="menu__tab" type="button" data-tab="salads" aria-controls="salads" aria-pressed="false">Салаты</button>
+                    <button class="menu__tab" type="button" data-tab="khinkal" aria-controls="khinkal" aria-pressed="false">Хинкал</button>
+                    <button class="menu__tab" type="button" data-tab="kurze" aria-controls="kurze" aria-pressed="false">Курзе</button>
+                    <button class="menu__tab" type="button" data-tab="chudu" aria-controls="chudu" aria-pressed="false">Чуду</button>
+                    <button class="menu__tab" type="button" data-tab="bakery" aria-controls="bakery" aria-pressed="false">Выпечка</button>
+                    <button class="menu__tab" type="button" data-tab="khachapuri" aria-controls="khachapuri" aria-pressed="false">Хачапури</button>
+                    <button class="menu__tab" type="button" data-tab="grill" aria-controls="grill" aria-pressed="false">Мангал</button>
+                    <button class="menu__tab" type="button" data-tab="hot" aria-controls="hot" aria-pressed="false">Горячее</button>
+                    <button class="menu__tab" type="button" data-tab="sides" aria-controls="sides" aria-pressed="false">Гарниры</button>
+                    <button class="menu__tab" type="button" data-tab="pizza" aria-controls="pizza" aria-pressed="false">Пицца</button>
+                    <button class="menu__tab" type="button" data-tab="rolls" aria-controls="rolls" aria-pressed="false">Роллы</button>
+                    <button class="menu__tab" type="button" data-tab="desserts" aria-controls="desserts" aria-pressed="false">Десерты</button>
+                    <button class="menu__tab" type="button" data-tab="drinks" aria-controls="drinks" aria-pressed="false">Холодные напитки</button>
+                    <button class="menu__tab" type="button" data-tab="coffee" aria-controls="coffee" aria-pressed="false">Кофе</button>
+                    <button class="menu__tab" type="button" data-tab="tea" aria-controls="tea" aria-pressed="false">Чай</button>
+                </div>
+                <div class="menu__picker">
+                    <label for="menuCategory">Раздел меню</label>
+                    <select id="menuCategory"></select>
+                </div>
+
+                <div class="results" hidden>
+ <div class="result-heading"><p role="status"></p><button type="button" class="btn btn--outline">Сбросить поиск ×</button></div>
+ <div class="menu__grid"></div></div>
+ <!-- Завтраки -->
+                <div class="menu__panel menu__panel--active" id="breakfast">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/abrikosovaya-kasha.jpg" alt="Абрикосовая каша" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Абрикосовая каша</h3>
+                                <p class="dish__desc">Сладкая каша из кураги, подаётся с урбечем и грецким орехом</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">330 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/gorskie-syrniki.jpg" alt="Горские сырники" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Горские сырники</h3>
+                                <p class="dish__desc">Подаются со сгущёнкой</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">450 ₽</span>
+                                    <span class="dish__weight">200 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/zavtrak-gorca.jpg" alt="Завтрак горца" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Завтрак горца</h3>
+                                <p class="dish__desc">Калмыцкий или ногайский чай, жареные пышки, отварное яйцо, сыр, сливочное масло</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">450 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/shakshuka.jpg" alt="Шакшука" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Шакшука</h3>
+                                <p class="dish__desc">Розовые помидоры, сыр фетакса, яйца, микс зелени, кунжут</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/risovaya-kasha-kuraga.jpg" alt="Рисовая каша с курагой" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Рисовая каша с курагой</h3>
+                                <p class="dish__desc">Рис басмати, молоко, сливочное масло, курага</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Овсяная каша</h3>
+                                <p class="dish__desc">Овсяные хлопья, молоко, сливочное масло</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Омлет Росу</h3>
+                                <p class="dish__desc">Яйцо, молоко, пармезан, микс зелени, розовые помидоры</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Супы -->
+                <div class="menu__panel" id="soups">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chechevichnyy-sup.jpg" alt="Чечевичный крем-суп" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чечевичный крем-суп</h3>
+                                <p class="dish__desc">Чечевица, мята, кимчи, томатная паста, гренки, лук, морковь, хмели-сунели</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">480 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/lagman.jpg" alt="Лагман говяжий" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Лагман говяжий</h3>
+                                <p class="dish__desc">Говядина, морковь, сельдерей, болгарский перец, пекинская капуста, стручковая фасоль, томатная паста, пшеничная лапша</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">590 ₽</span>
+                                    <span class="dish__weight">400 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/khakhari.jpg" alt="Хахари" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Хахари</h3>
+                                <p class="dish__desc">Нут, чёрный горох, пшено, кукуруза, фасоль, лук, тмин, сушёная говядина, сушёная колбаса</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">650 ₽</span>
+                                    <span class="dish__weight">350 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/sup-kurinyy.jpg" alt="Куриный суп с домашней лапшой" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Куриный суп с домашней лапшой</h3>
+                                <p class="dish__desc">Куриная грудка, пшеничная лапша, микс зелени, морковь, лук</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">490 ₽</span>
+                                    <span class="dish__weight">350 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/borshch.jpg" alt="Борщ" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Борщ</h3>
+                                <p class="dish__desc">Говядина, свёкла, морковь, белокочанная капуста, картофель, лук, томатная паста, микс зелени, сметана</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">400 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Фасолевый</h3>
+                                <p class="dish__desc">Фасоль, сушёная говядина, морковь, болгарский перец, лук, томатная паста, пшеничная лапша</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">650 ₽</span>
+                                    <span class="dish__weight">400 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Салаты -->
+                <div class="menu__panel" id="salads">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-rosu.jpg" alt="Салат «Росу»" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Росу</h3>
+                                <p class="dish__desc">Розовые помидоры, болгарский перец, инжир, гранат, красный лук, мята, грецкий орех, подвяленные помидоры, микс зелени, овечий сыр, оливковое масло, лимонный сок, наршараб</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">790 ₽</span>
+                                    <span class="dish__weight">480 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-tomaty-suluguni.jpg" alt="Томаты с сулугуни" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Томаты с сулугуни</h3>
+                                <p class="dish__desc">Розовые помидоры, микс зелени, обжаренный сулугуни, кедровые орехи, наршараб</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-teplyy.jpg" alt="Тёплый с говяжьей вырезкой" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Тёплый с говяжьей вырезкой</h3>
+                                <p class="dish__desc">Говяжья вырезка, болгарский перец, руккола, розовые помидоры, кедровый орех, соевый соус</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-gorskiy.jpg" alt="Горский" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Горский</h3>
+                                <p class="dish__desc">Розовые помидоры, огурцы, красный лук, дагестанский сыр, микс зелени</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">590 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-baklazhany.jpg" alt="Хрустящие баклажаны" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Хрустящие баклажаны</h3>
+                                <p class="dish__desc">Баклажаны, розовые помидоры, микс зелени, сыр фетакса, кедровые орехи, кунжут</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">790 ₽</span>
+                                    <span class="dish__weight">260 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-cezar-kurica.jpg" alt="Цезарь с курицей" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Цезарь с курицей</h3>
+                                <p class="dish__desc">Айсберг, куриная грудка, черри, пармезан, соус цезарь, гренки</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">230 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/salat-cezar-krevetki.jpg" alt="Цезарь с креветками" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Цезарь с креветками</h3>
+                                <p class="dish__desc">Айсберг, тигровые креветки, черри, пармезан, соус цезарь, гренки</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">230 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/ovoshchnoy-buket.jpg" alt="Овощной букет" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Овощной букет</h3>
+                                <p class="dish__desc">Розовый помидор, огурцы, болгарский перец, дагестанский сыр, микс зелени</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">950 ₽</span>
+                                    <span class="dish__weight">630 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Хинкал -->
+                <div class="menu__panel" id="khinkal">
+                    <p class="menu__desc">Нажмите на хинкал, чтобы выбрать мясо. Порция хинкала 700 г, мяса 120 г.</p>
+                    <div class="menu__grid">
+                        <article class="dish dish--choose" data-dish="avarskiy" aria-haspopup="dialog" tabindex="0" role="button" aria-label="Аварский: выбрать мясо">
+                            <div class="dish__photo">
+                                <img src="img/menu/avarskiy-baranina.jpg" alt="Аварский хинкал с бараниной" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Аварский</h3>
+                                <p class="dish__desc">Пышные кусочки теста на кефире</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">от 780 ₽</span>
+                                    <span class="dish__weight">700 г</span>
+                                </div>
+                                <span class="dish__choose">Выбрать мясо</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--choose" data-dish="darginskiy" aria-haspopup="dialog" tabindex="0" role="button" aria-label="Даргинский: выбрать мясо">
+                            <div class="dish__photo">
+                                <img src="img/menu/darginskiy-myaso.jpg" alt="Даргинский хинкал с сушёным мясом" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Даргинский</h3>
+                                <p class="dish__desc">Пышки из слоёного теста, варятся на пару</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">от 780 ₽</span>
+                                    <span class="dish__weight">700 г</span>
+                                </div>
+                                <span class="dish__choose">Выбрать мясо</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--choose" data-dish="lakskiy" aria-haspopup="dialog" tabindex="0" role="button" aria-label="Лакский: выбрать мясо">
+                            <div class="dish__photo">
+                                <img src="img/menu/lakskiy-baranina.jpg" alt="Лакский хинкал с бараниной" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Лакский</h3>
+                                <p class="dish__desc">Клёцки из теста, подаются в бульоне</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">от 780 ₽</span>
+                                    <span class="dish__weight">700 г</span>
+                                </div>
+                                <span class="dish__choose">Выбрать мясо</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--choose" data-dish="lezginskiy" aria-haspopup="dialog" tabindex="0" role="button" aria-label="Лезгинский / кумыкский: выбрать мясо">
+                            <div class="dish__photo">
+                                <img src="img/menu/lezginskiy-kurica.jpg" alt="Кумыкский хинкал с курицей" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Лезгинский / кумыкский</h3>
+                                <p class="dish__desc">Тонкие кусочки теста ромбиками</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">от 780 ₽</span>
+                                    <span class="dish__weight">700 г</span>
+                                </div>
+                                <span class="dish__choose">Выбрать мясо</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--choose" data-dish="zhizhig" aria-haspopup="dialog" tabindex="0" role="button" aria-label="Жижиг-галнаш: выбрать мясо">
+                            <div class="dish__photo">
+                                <img src="img/menu/zhizhig-baranina.jpg" alt="Жижиг-галнаш с бараниной" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Жижиг-галнаш</h3>
+                                <p class="dish__desc">Галушки из пшеничной муки</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">от 780 ₽</span>
+                                    <span class="dish__weight">700 г</span>
+                                </div>
+                                <span class="dish__choose">Выбрать мясо</span>
+                            </div>
+                        </article>
+                        <article class="dish dish--choose" data-dish="ahyar" aria-haspopup="dialog" tabindex="0" role="button" aria-label="Ахьар галнаш: выбрать мясо">
+                            <div class="dish__photo">
+                                <img src="img/menu/ahyar-baranina.jpg" alt="Ахьар галнаш с бараниной" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Ахьар галнаш</h3>
+                                <p class="dish__desc">Галушки из кукурузной муки</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">от 780 ₽</span>
+                                    <span class="dish__weight">700 г</span>
+                                </div>
+                                <span class="dish__choose">Выбрать мясо</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <h3 class="menu__subtitle">Добавки к хинкалу</h3>
+                    <ul class="menu__list">
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Отварная говядина</span>
+                                <span class="menu__row-weight">120 г</span>
+                            </div>
+                            <span class="menu__row-price">490 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Отварная баранина</span>
+                                <span class="menu__row-weight">120 г</span>
+                            </div>
+                            <span class="menu__row-price">550 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Отварная курица</span>
+                                <span class="menu__row-weight">120 г</span>
+                            </div>
+                            <span class="menu__row-price">350 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Отварное сушёное мясо</span>
+                                <span class="menu__row-weight">120 г</span>
+                            </div>
+                            <span class="menu__row-price">650 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Отварная сушёная колбаса</span>
+                                <span class="menu__row-weight">120 г</span>
+                            </div>
+                            <span class="menu__row-price">650 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Бульон говяжий</span>
+                                <span class="menu__row-weight">200 г</span>
+                            </div>
+                            <span class="menu__row-price">180 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/sous-tomat-chesnok.jpg" alt="Томатный соус с чесноком" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Томатный соус с чесноком</span>
+                                <span class="menu__row-weight">50 г</span>
+                            </div>
+                            <span class="menu__row-price">100 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/sous-smetana-chesnok.jpg" alt="Сметанный соус с чесноком" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Сметанный соус с чесноком</span>
+                                <span class="menu__row-weight">50 г</span>
+                            </div>
+                            <span class="menu__row-price">100 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Картофельный соус с чесноком</span>
+                                <span class="menu__row-weight">50 г</span>
+                            </div>
+                            <span class="menu__row-price">120 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Берам</span>
+                                <span class="menu__row-weight">50 г</span>
+                            </div>
+                            <span class="menu__row-price">100 ₽</span>
+                        </li>
+                    </ul>
+                    </div>
+
+                <!-- Курзе -->
+                <div class="menu__panel" id="kurze">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/ku-myas.jpg" alt="Курзе с мясом" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Курзе с мясом</h3>
+                                <p class="dish__desc">Говядина, лук, тмин</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">590 ₽</span>
+                                    <span class="dish__weight">280 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/ku-tvorog.jpg" alt="Курзе с творогом" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Курзе с творогом</h3>
+                                <p class="dish__desc">Дагестанский творог, куриное яйцо</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">280 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/ku-kartofel.jpg" alt="Курзе с картофелем" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Курзе с картофелем</h3>
+                                <p class="dish__desc">Картофельное пюре</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">490 ₽</span>
+                                    <span class="dish__weight">280 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/ku-zelen.jpg" alt="Курзе с зеленью" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Курзе с зеленью</h3>
+                                <p class="dish__desc">Шпинат, зелёный лук, куриное яйцо</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">280 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Чуду -->
+                <div class="menu__panel" id="chudu">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-myaso.jpg" alt="Чуду с мясом" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с мясом</h3>
+                                <p class="dish__desc">Говяжий фарш, лук</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">460 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-kartofel.jpg" alt="Чуду с картофелем" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с картофелем</h3>
+                                <p class="dish__desc">Картофельное пюре</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-syr.jpg" alt="Чуду с сыром" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с сыром</h3>
+                                <p class="dish__desc">Моцарелла, сулугуни</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с сыром и картофелем</h3>
+                                <p class="dish__desc">Моцарелла, сулугуни, картофельное пюре</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-tvorog.jpg" alt="Чуду с творогом" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с творогом</h3>
+                                <p class="dish__desc">Дагестанский творог, куриное яйцо</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-syr-pomidory.jpg" alt="Чуду с сыром и помидорами" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с сыром и помидорами</h3>
+                                <p class="dish__desc">Розовые помидоры, моцарелла, сулугуни</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-tykva.jpg" alt="Чуду с тыквой" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с тыквой</h3>
+                                <p class="dish__desc">Тыква, грецкий орех, лук</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/chudu-zelen.jpg" alt="Чуду с зеленью" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чуду с зеленью</h3>
+                                <p class="dish__desc">Шпинат, зелёный лук</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/botishal.jpg" alt="Ботишал" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Ботишал</h3>
+                                <p class="dish__desc">Начинка из тянущегося творога, посыпается толокном</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">610 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Выпечка -->
+                <div class="menu__panel" id="bakery">
+                    <p class="menu__desc">Даргинское чуду — традиционный дагестанский пирог из тонко раскатанного теста с сочной начинкой на выбор.</p>
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/darginskoe-chudu-myaso-kartofel.jpg" alt="Даргинское чуду с мясом и картофелем" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Даргинское чуду с мясом и картофелем</h3>
+                                <p class="dish__desc">Говяжий фарш, картофель, лук, тмин</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">990 ₽</span>
+                                    <span class="dish__weight">950 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/darginskoe-chudu-sushenoe-myaso.jpg" alt="Даргинское чуду с сушёным мясом и колбасой" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Даргинское чуду с сушёным мясом и колбасой</h3>
+                                <p class="dish__desc">Сушёное мясо, колбаса, картофель, тмин</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">1 100 ₽</span>
+                                    <span class="dish__weight">950 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Даргинское чуду с курицей и грибами</h3>
+                                <p class="dish__desc">Курица, шампиньоны, сметана</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">950 ₽</span>
+                                    <span class="dish__weight">950 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/darginskoe-chudu-syr-kartofel.jpg" alt="Даргинское чуду с сыром и картофелем" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Даргинское чуду с сыром и картофелем</h3>
+                                <p class="dish__desc">Моцарелла, сулугуни, картофель</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">750 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/darginskoe-chudu-tvorog-zelen.jpg" alt="Даргинское чуду с творогом и зеленью" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Даргинское чуду с творогом и зеленью</h3>
+                                <p class="dish__desc">Творог, зелень, сметана</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">600 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/kyachi.jpg" alt="Къячи" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Къячи</h3>
+                                <p class="dish__desc">Бездрожжевое тесто, говяжий фарш</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">790 ₽</span>
+                                    <span class="dish__weight">670 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Хачапури -->
+                <div class="menu__panel" id="khachapuri">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/khachapuri-imeretinskiy.jpg" alt="Хачапури по-имеретински" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Хачапури по-имеретински</h3>
+                                <p class="dish__desc">Моцарелла, сулугуни</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">450 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/khachapuri-adzharskiy.jpg" alt="Хачапури по-аджарски" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Хачапури по-аджарски</h3>
+                                <p class="dish__desc">Моцарелла, сулугуни, куриное яйцо</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">450 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Мангал -->
+                <div class="menu__panel" id="grill">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/shashlyk-koreyka.jpg" alt="Шашлык из корейки ягнёнка" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Шашлык из корейки ягнёнка</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">1 250 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/shashlyk-govyazhya-vyrezka.jpg" alt="Шашлык из говяжьей вырезки" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Шашлык из говяжьей вырезки</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">990 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/shashlyk-yagnenok.jpg" alt="Шашлык из мякоти ягнёнка" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Шашлык из мякоти ягнёнка</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">890 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Семечки</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/shashlyk-krylya.jpg" alt="Шашлык из куриных крыльев" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Шашлык из куриных крыльев</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">650 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/shashlyk-grudka.jpg" alt="Шашлык из куриной грудки" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Шашлык из куриной грудки</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/lyulya-govyadina.jpg" alt="Люля из говядины" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Люля из говядины</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/lyulya-baranina.jpg" alt="Люля из баранины" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Люля из баранины</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">750 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Люля из курицы</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">650 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/cyplenok-tabaka-mangal.jpg" alt="Цыплёнок табака на мангале" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Цыплёнок табака на мангале</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">1 090 ₽</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Горячее -->
+                <div class="menu__panel" id="hot">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/befstroganov.jpg" alt="Бефстроганов" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Бефстроганов</h3>
+                                <p class="dish__desc">Говяжья вырезка, лук, грибы, сливки, картофельное пюре</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">380 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/zharkoe-baranina.jpg" alt="Жаркое из баранины" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Жаркое из баранины</h3>
+                                <p class="dish__desc">Баранина, картофель, лук, болгарский перец, баклажан, розовые помидоры, микс зелени</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">950 ₽</span>
+                                    <span class="dish__weight">400 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/zharkoe-govyadina.jpg" alt="Жаркое из говядины" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Жаркое из говядины</h3>
+                                <p class="dish__desc">Говядина, картофель, лук, болгарский перец, баклажан, розовые помидоры, микс зелени</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">890 ₽</span>
+                                    <span class="dish__weight">400 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/zharkoe-kurica.jpg" alt="Жаркое из курицы" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Жаркое из курицы</h3>
+                                <p class="dish__desc">Куриная грудка, картофель, лук, болгарский перец, баклажан, розовые помидоры, микс зелени</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">400 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/kurica-po-arabski.jpg" alt="Курица по-арабски" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Курица по-арабски</h3>
+                                <p class="dish__desc">Отбивная куриная грудка, моцарелла, майонез, грецкий орех, картофель фри</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/cyplenok-tabaka.jpg" alt="Цыплёнок табака" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Цыплёнок табака</h3>
+                                <p class="dish__desc">Цыплёнок</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">990 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/kurinaya-grudka-ovoshchi.jpg" alt="Куриная грудка с овощами гриль" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Куриная грудка с овощами гриль</h3>
+                                <p class="dish__desc">Куриная грудка, баклажан, розовый помидор, картофель, болгарский перец, грибы</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">850 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/dolma.jpg" alt="Долма" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Долма</h3>
+                                <p class="dish__desc">Говяжий фарш, виноградные листья, микс зелени, рис, сметана</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">580 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/burger-rosu.jpg" alt="Бургер Росу" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Бургер Росу</h3>
+                                <p class="dish__desc">Булочка, говяжья котлета с имеретинским сыром, чеддер, айсберг, красный лук, картофель фри, кетчуп</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">950 ₽</span>
+                                    <span class="dish__weight">350 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Гарниры -->
+                <div class="menu__panel" id="sides">
+                    <ul class="menu__list">
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/ovoshchi-gril.jpg" alt="Овощи гриль" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Овощи гриль</span>
+                                <span class="menu__row-weight">200 г</span>
+                                <span class="menu__row-desc">Болгарский перец, баклажаны, помидор, грибы, картофель</span>
+                            </div>
+                            <span class="menu__row-price">450 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Картофель жареный с грибами</span>
+                                <span class="menu__row-weight">200 г</span>
+                                <span class="menu__row-desc">Картофель, лук, микс зелени</span>
+                            </div>
+                            <span class="menu__row-price">420 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/kartofel-pyure.jpg" alt="Картофельное пюре" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Картофельное пюре</span>
+                                <span class="menu__row-weight">150 г</span>
+                                <span class="menu__row-desc">Картофель, молоко, сливочное масло</span>
+                            </div>
+                            <span class="menu__row-price">350 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Пилав</span>
+                                <span class="menu__row-weight">150 г</span>
+                                <span class="menu__row-desc">Рис, макароны орзо, сливочное масло</span>
+                            </div>
+                            <span class="menu__row-price">350 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/kartofel-fri.jpg" alt="Картофель фри" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Картофель фри</span>
+                                <span class="menu__row-weight">140 г</span>
+                            </div>
+                            <span class="menu__row-price">290 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/kartofel-derevenski.jpg" alt="Картофель по-деревенски" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Картофель по-деревенски</span>
+                                <span class="menu__row-weight">140 г</span>
+                            </div>
+                            <span class="menu__row-price">290 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/grechka.jpg" alt="Гречка" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Гречка</span>
+                                <span class="menu__row-weight">150 г</span>
+                            </div>
+                            <span class="menu__row-price">290 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/griby-ugli.jpg" alt="Грибы на углях" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Грибы на углях</span>
+                                <span class="menu__row-weight">180 г</span>
+                            </div>
+                            <span class="menu__row-price">450 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/kartofel-ugli.jpg" alt="Молодой картофель на углях" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Молодой картофель на углях</span>
+                                <span class="menu__row-weight">180 г</span>
+                            </div>
+                            <span class="menu__row-price">420 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/ovoshchi-ugli.jpg" alt="Овощи на углях" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Овощи на углях</span>
+                                <span class="menu__row-weight">180 г</span>
+                                <span class="menu__row-desc">Болгарский перец, розовый помидор, баклажан</span>
+                            </div>
+                            <span class="menu__row-price">450 ₽</span>
+                        </li>
+                    </ul>
+                    </div>
+
+                <!-- Пицца -->
+                <div class="menu__panel" id="pizza">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/pizza-chetyre-syra.jpg" alt="Четыре сыра" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Четыре сыра</h3>
+                                <p class="dish__desc">Моцарелла, творожный сыр, дор блю, камамбер, сливки 33%</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">790 ₽</span>
+                                    <span class="dish__weight">490 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/pizza-margarita.jpg" alt="Маргарита" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Маргарита</h3>
+                                <p class="dish__desc">Моцарелла, розовые помидоры, томатный соус</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">590 ₽</span>
+                                    <span class="dish__weight">490 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/pizza-cezar.jpg" alt="Цезарь" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Цезарь</h3>
+                                <p class="dish__desc">Моцарелла, соус цезарь, куриная грудка, айсберг, черри, пармезан</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">790 ₽</span>
+                                    <span class="dish__weight">490 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/pizza-pepperoni.jpg" alt="Пепперони" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Пепперони</h3>
+                                <p class="dish__desc">Моцарелла, томатный соус, пепперони</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">790 ₽</span>
+                                    <span class="dish__weight">490 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/pizza-salmone.jpg" alt="Сальмоне" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Сальмоне</h3>
+                                <p class="dish__desc">Моцарелла, томатный соус, слабосолёный лосось, творожный сыр, лимон, руккола</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">950 ₽</span>
+                                    <span class="dish__weight">490 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Роллы -->
+                <div class="menu__panel" id="rolls">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/roll-filadelfiya.jpg" alt="Филадельфия" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Филадельфия</h3>
+                                <p class="dish__desc">Рис, нори, сливочный сыр, огурец, лосось</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">750 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/roll-cezar.jpg" alt="Цезарь" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Цезарь</h3>
+                                <p class="dish__desc">Рис, нори, розовый помидор, айсберг, соус цезарь, куриная грудка, кляр, сухари</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">590 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Горячий шик</h3>
+                                <p class="dish__desc">Рис, нори, соус спайси, соус унаги, сливочный сыр, лосось, огурец, кляр, сухари</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">360 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Калифорния</h3>
+                                <p class="dish__desc">Рис, нори, краб, сливочный сыр, огурец, икра масаго</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">690 ₽</span>
+                                    <span class="dish__weight">240 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/roll-oysi.jpg" alt="Ойси" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Ойси</h3>
+                                <p class="dish__desc">Рис, нори, креветки, лосось, сливочный сыр, огурец, икра масаго, соус спайси, соус унаги</p>
+                                <div class="dish__meta">
+                                    <span class="dish__price">750 ₽</span>
+                                    <span class="dish__weight">300 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Десерты -->
+                <div class="menu__panel" id="desserts">
+                    <div class="menu__grid">
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/botlikhskiy-pirog.jpg" alt="Ботлихский пирог" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Ботлихский пирог</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">390 ₽</span>
+                                    <span class="dish__weight">230 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/molochnyy-pirog.jpg" alt="Молочный пирог" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Молочный пирог</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">250 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo">
+                                <img src="img/menu/sochinskaya-pakhvala.jpg" alt="Сочинская пахвала" loading="lazy" decoding="async" width="600" height="600">
+                            </div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Сочинская пахвала</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">190 ₽</span>
+                                    <span class="dish__weight">1 шт</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Чизкейк</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">130 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Мёд с орехами</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">550 ₽</span>
+                                    <span class="dish__weight">100 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Варенье в ассортименте</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">450 ₽</span>
+                                    <span class="dish__weight">120 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Урбеч в ассортименте</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">290 ₽</span>
+                                    <span class="dish__weight">100 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Мёд горный</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">190 ₽</span>
+                                    <span class="dish__weight">50 г</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="dish">
+                            <div class="dish__photo dish__photo--placeholder" aria-hidden="true"></div>
+                            <div class="dish__info">
+                                <h3 class="dish__name">Мороженое в ассортименте</h3>
+                                <div class="dish__meta">
+                                    <span class="dish__price">190 ₽</span>
+                                    <span class="dish__weight">50 г</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+
+                <!-- Холодные напитки -->
+                <div class="menu__panel" id="drinks">
+                    <ul class="menu__list">
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/kompot-bagdan.jpg" alt="Компоты «Bagdan»" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Компот в ассортименте «Bagdan»</span>
+                                <span class="menu__row-weight">1 л</span>
+                            </div>
+                            <span class="menu__row-price">650 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/rychal-su.jpg" alt="Минеральная вода «Рычал-Су»" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Минеральная вода «Рычал-Су»</span>
+                                <span class="menu__row-weight">0,5 л</span>
+                            </div>
+                            <span class="menu__row-price">250 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Вода без газа «Mever»</span>
+                                <span class="menu__row-weight">0,5 л</span>
+                            </div>
+                            <span class="menu__row-price">250 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/milaf.jpg" alt="Финиковая кола «Milaf»" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Финиковая кола «Milaf»</span>
+                                <span class="menu__row-weight">0,24 л</span>
+                            </div>
+                            <span class="menu__row-price">260 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/coca-cola.jpg" alt="Coca-Cola Classic" loading="lazy" decoding="async" width="600" height="600"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Coca-Cola Classic</span>
+                                <span class="menu__row-weight">0,33 л</span>
+                            </div>
+                            <span class="menu__row-price">290 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-photo"><img src="img/menu/natakhtari.jpg" alt="Газированный напиток «Натахтари»" loading="lazy" decoding="async" width="349" height="300"></div>
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Газированный напиток «Натахтари»</span>
+                                <span class="menu__row-weight">0,5 л</span>
+                            </div>
+                            <span class="menu__row-price">260 ₽</span>
+                        </li>
+                    </ul>
+                    </div>
+
+                <!-- Кофе -->
+                <div class="menu__panel" id="coffee">
+                    <ul class="menu__list">
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Американо</span>
+                                <span class="menu__row-weight">0,2 / 0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">200 / 220 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Латте</span>
+                                <span class="menu__row-weight">0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">300 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Айс латте</span>
+                                <span class="menu__row-weight">0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">300 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Глясе</span>
+                                <span class="menu__row-weight">0,2 / 0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">320 / 350 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Раф</span>
+                                <span class="menu__row-weight">0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">350 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Раф урбеч</span>
+                                <span class="menu__row-weight">0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">380 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Эспрессо</span>
+                            </div>
+                            <span class="menu__row-price">190 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Двойной эспрессо</span>
+                            </div>
+                            <span class="menu__row-price">200 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Капучино</span>
+                                <span class="menu__row-weight">0,2 / 0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">250 / 270 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Флэт уайт</span>
+                                <span class="menu__row-weight">0,2 л</span>
+                            </div>
+                            <span class="menu__row-price">300 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Айс кофе / айс кофе урбеч</span>
+                                <span class="menu__row-weight">0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">400 / 450 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Горячий шоколад</span>
+                                <span class="menu__row-weight">0,2 / 0,3 л</span>
+                            </div>
+                            <span class="menu__row-price">220 / 250 ₽</span>
+                        </li>
+                    </ul>
+                    </div>
+
+                <!-- Чай -->
+                <div class="menu__panel" id="tea">
+                    <p class="menu__desc">Чайник 0,8 л.</p>
+                    <ul class="menu__list">
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Чёрный</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">450 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Молочный улун</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">550 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Сенча</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">450 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Травяной сбор</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">550 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Смородиновый</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">690 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Облепиховый</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">690 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Малиновый</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">750 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Облепиховый с имбирём</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">750 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Облепиха-цитрус</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">750 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Облепиха-малина</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">790 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Смородина-малина</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">850 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Калмыцкий</span>
+                                <span class="menu__row-weight">0,8 л</span>
+                            </div>
+                            <span class="menu__row-price">690 ₽</span>
+                        </li>
+                    </ul>
+
+                    <h3 class="menu__subtitle">Добавки к чаю</h3>
+                    <ul class="menu__list">
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Чабрец</span>
+                            </div>
+                            <span class="menu__row-price">80 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Лимон</span>
+                            </div>
+                            <span class="menu__row-price">80 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Гвоздика</span>
+                            </div>
+                            <span class="menu__row-price">80 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Имбирь</span>
+                            </div>
+                            <span class="menu__row-price">80 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Мята</span>
+                            </div>
+                            <span class="menu__row-price">80 ₽</span>
+                        </li>
+                        <li class="menu__row">
+                            <div class="menu__row-info">
+                                <span class="menu__row-name">Сироп</span>
+                            </div>
+                            <span class="menu__row-price">80 ₽</span>
+                        </li>
+                    </ul>
+                    </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="section route"><div class="container"><p class="section__label">Путь гостя</p>
+ <ol><li>Выбор блюда</li><li>Бронь стола</li><li>Мангал и кухня</li><li>Общий стол</li></ol></div></section>
+ <!-- Интерьер -->
+        <section class="section" id="interior">
+            <div class="container">
+                <p class="section__label">Интерьер</p>
+                <h2 class="section__title">Как у нас внутри</h2>
+
+                <div class="gallery">
+                    <button type="button" class="gallery__item" aria-haspopup="dialog">
+                        <img src="img/rosu-zal.webp" alt="Гостевой зал ресторана «РОСУ»" loading="lazy" decoding="async" width="600" height="800">
+                    <span>Гостевой зал<svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></span></button>
+                    <button type="button" class="gallery__item" aria-haspopup="dialog">
+                        <img src="img/rosu-interior.webp" alt="Интерьер ресторана «РОСУ»" loading="lazy" decoding="async" width="800" height="800">
+                    <span>Детали<svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></span></button>
+                    <button type="button" class="gallery__item" aria-haspopup="dialog">
+                        <img src="img/rosu-gostepreimstvo.webp" alt="Стол с блюдами и интерьер ресторана «РОСУ»" loading="lazy" decoding="async" width="600" height="800">
+                    <span>За столом<svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M9 31 31 9M10 9H31V30"/></svg></span></button>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Отзывы -->
+        <section class="section stone" id="reviews">
+            <div class="container">
+                <p class="section__label">Отзывы</p>
+                <h2 class="section__title">Что говорят гости</h2>
+
+                <div class="reviews">
+                    <div class="reviews__number">5,0<div aria-hidden="true">★★★★★</div></div>
+                    <div class="stamp"><span>Хорошее<br>место</span><strong>2026</strong></div><div class="reviews__info">
+                        <p class="reviews__text">
+                            Средняя оценка на Яндекс Картах по 200+ отзывам.
+                            Ресторан получил знак «Хорошее место 2026».
+                        </p>
+                        <div class="reviews__buttons">
+                            <a class="btn btn--outline" href="https://yandex.ru/maps/org/rosu/86824476078/reviews/" target="_blank" rel="noopener">Читать отзывы</a>
+                            <a class="btn btn--outline" href="https://yandex.ru/maps/org/rosu/86824476078/reviews/?add-review=true" target="_blank" rel="noopener">Оставить отзыв</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Бронирование -->
+        <section class="section booking" id="booking">
+            <div class="booking__ornament"></div>
+
+            <div class="container booking__inner">
+                <div>
+                    <p class="section__label">Бронирование</p>
+                    <h2 class="section__title">Забронировать стол</h2>
+                    <p class="booking__note">Бронь по телефону или в Telegram на тот же номер.</p>
+                </div>
+
+                <div class="booking__call">
+                    <a class="booking__phone" id="bookingPhone" href="tel:+79630500050">+7 (963) 050-00-50</a>
+                    <p class="booking__text">
+                        Скажите дату, время и сколько будет гостей, и мы подберём стол.
+                        Можно написать и в Telegram.
+                    </p>
+                    <div class="booking__buttons">
+                        <a class="btn" href="tel:+79630500050">Позвонить</a>
+                        <a class="btn btn--outline" href="https://t.me/+79630500050" target="_blank" rel="noopener">Telegram</a>
+                        <button class="btn btn--outline" id="copyPhone" type="button">Скопировать номер</button>
+                    </div>
+                    <small class="booking__message" role="status" id="copyMessage"></small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section class="section stone" id="contacts">
+            <div class="container">
+                <p class="section__label">Контакты</p>
+                <h2 class="section__title">Как нас найти</h2>
+
+                <div class="contacts">
+                    <div class="contacts__item">
+                        <h3 class="contacts__title"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 37Q7 23 7 16A13 13 0 1 1 33 16Q33 23 20 37ZM25 16A5 5 0 1 1 15 16 5 5 0 1 1 25 16"/></svg>Адрес</h3>
+                        <p class="contacts__text">
+                            Москва, ул. Каховка, 28к2<br>
+                            750 м от метро Зюзино<br>
+                            <a href="https://yandex.ru/maps/org/rosu/86824476078/" target="_blank" rel="noopener">Открыть на карте</a>
+                        </p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M11 4 5 8Q3 18 15 29Q25 38 32 35L36 29 27 22 23 26Q17 24 14 17L18 13Z"/></svg>Телефон</h3>
+                        <p class="contacts__text">
+                            <a href="tel:+79630500050">+7 (963) 050-00-50</a><br>
+                            бронь и заказ с собой
+                        </p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M37 20A17 17 0 1 1 3 20 17 17 0 1 1 37 20M20 10V20L27 24"/></svg>Часы работы</h3>
+                        <p class="contacts__text">
+                            Ежедневно до 00:00<br>
+                            Оплата картой и наличными
+                        </p>
+                    </div>
+                    <div class="contacts__item">
+                        <h3 class="contacts__title"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M3 19 36 5 29 35 19 27 14 32 13 23ZM13 23 30 11 17 25 14 32"/></svg>Мы в сети</h3>
+                        <p class="contacts__text">
+                            <a href="https://t.me/+79630500050" target="_blank" rel="noopener">Telegram</a><br>
+                            <a href="https://restoran-rosu.ru" target="_blank" rel="noopener">restoran-rosu.ru</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div><a class="header__logo" href="#"><svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M2 34 12 20 15 24M38 34 28 20 25 24M13 34 16 10H24L27 34ZM15 8 20 2 25 8ZM20 15V19M18 34V28Q20 24 22 28V34M6 34H34"/></svg>РОСУ</a><p class="hero__text">
+                    Аварский, даргинский, лакский и лезгинский хинкал, жижиг-галнаш,
+                    курзе, чуду и шашлык на мангале. Москва, Каховка, 28к2.
+                </p>
+
+                </div>
+ <div><b>Разделы</b><a href="#about">О нас</a><a href="#interior">Интерьер</a><a href="#reviews">Отзывы</a></div>
+ <div><b>Меню</b><a href="#menu" data-category="khinkal">Хинкал</a><a href="#menu" data-category="grill">Мангал</a><a href="#menu" data-category="kurze">Курзе</a></div>
+ <div><b>Контакты</b><a href="#contacts">Каховка, 28к2</a><a href="tel:+79630500050">+7 (963) 050-00-50</a><a href="#booking">Бронь</a></div>
+            <span>© 2026 «РОСУ», ресторан горской кухни, Москва, ул. Каховка, 28к2</span>
+        </div>
+    </footer>
+
+    <!-- Окно выбора мяса для хинкала -->
+    <div class="modal" id="meatModal" aria-hidden="true">
+        <div class="modal__overlay" data-close></div>
+
+        <div class="modal__window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal__close" type="button" data-close aria-label="Закрыть">&times;</button>
+
+            <div class="modal__body">
+                <div class="modal__photo" id="modalPhoto" hidden></div>
+
+                <div class="modal__content">
+                    <p class="section__label">Хинкал</p>
+                    <h3 class="modal__title" id="modalTitle"></h3>
+                    <p class="modal__desc" id="modalDesc"></p>
+                    <p class="modal__weight">Хинкал 700 г, мясо 120 г</p>
+
+                    <p class="modal__label">Выберите мясо</p>
+                    <div class="meat" id="meatList">
+                        <button class="meat__item" type="button" aria-pressed="false" data-meat="govyadina" data-price="890">
+                            <span>Говядина</span>
+                            <span class="meat__price">890 ₽</span>
+                        </button>
+                        <button class="meat__item" type="button" aria-pressed="false" data-meat="baranina" data-price="950">
+                            <span>Баранина</span>
+                            <span class="meat__price">950 ₽</span>
+                        </button>
+                        <button class="meat__item" type="button" aria-pressed="false" data-meat="kurica" data-price="780">
+                            <span>Курица</span>
+                            <span class="meat__price">780 ₽</span>
+                        </button>
+                        <button class="meat__item" type="button" aria-pressed="false" data-meat="myaso" data-price="950">
+                            <span>Сушёное мясо</span>
+                            <span class="meat__price">950 ₽</span>
+                        </button>
+                        <button class="meat__item" type="button" aria-pressed="false" data-meat="kolbasa" data-price="950">
+                            <span>Сушёная колбаса</span>
+                            <span class="meat__price">950 ₽</span>
+                        </button>
+                    </div>
+
+                    <div class="modal__footer">
+                        <div>
+                            <span class="modal__total-label">Итого</span>
+                            <span class="modal__total" id="modalTotal" aria-live="polite"></span>
+                        </div>
+                        <a class="btn" href="tel:+79630500050">Заказать по телефону</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <dialog id="viewer" aria-label="Фотография интерьера">
+ <button class="prev" aria-label="Предыдущее фото">←</button>
+ <button class="next" aria-label="Следующее фото">→</button><button class="modal__close" aria-label="Закрыть">×</button></dialog>
+    <script src="js/main.js"></script>
+    <script src="js/eagle.js"></script>
+</body>
+</html>
