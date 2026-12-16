@@ -1264,3 +1264,9 @@ body:has(dialog[open],.mobile-menu--open){overflow:hidden}
   to{transform:translateX(10%) scaleX(1.21)}
  }
 }
+
+/* Угловатое начертание РОСУ */
+.word h1{width:min(60vw,740px);height:auto;aspect-ratio:570/290;margin:auto;padding:0;line-height:1}
+.word{bottom:calc(50% - 26px)}
+.word .eyebrow{margin-bottom:20px}
+@media(max-width:740px){.word{bottom:calc(53% - .165em)}.word h1{width:84vw}}
